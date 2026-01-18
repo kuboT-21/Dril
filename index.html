@@ -12,7 +12,6 @@
     p.p3 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Hiragino Sans'}
     span.s1 {font: 12.0px 'Hiragino Sans'}
     span.s2 {font: 12.0px Helvetica}
-    span.s3 {font: 12.0px 'Lucida Grande'}
   </style>
 </head>
 <body>
@@ -21,162 +20,202 @@
 <p class="p1">&lt;head&gt;</p>
 <p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
 <p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;2<span class="s1">けたのかけざん</span> <span class="s1">れんしゅう</span>&lt;/title&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;700&amp;display=swap" rel="stylesheet"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;3<span class="s1">ねんせいのかけざん</span> <span class="s1">れんしゅう</span>&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&amp;display=swap" rel="stylesheet"&gt;</p>
 <p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>:root {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--bg-color: #fff9e6; /* <span class="s1">やさしい黄色</span> */</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--main-color: #ff9800; /* <span class="s1">オレンジ</span> */</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--text-color: #4a4a4a;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
 <p class="p1"><span class="Apple-converted-space">        </span>body {</p>
 <p class="p1"><span class="Apple-converted-space">            </span>font-family: 'Zen Maru Gothic', sans-serif;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>background-color: #f0f9ff;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: var(--bg-color);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: var(--text-color);</p>
 <p class="p1"><span class="Apple-converted-space">            </span>display: flex;</p>
 <p class="p1"><span class="Apple-converted-space">            </span>justify-content: center;</p>
 <p class="p1"><span class="Apple-converted-space">            </span>align-items: center;</p>
 <p class="p1"><span class="Apple-converted-space">            </span>height: 100vh;</p>
 <p class="p1"><span class="Apple-converted-space">            </span>margin: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>overflow: hidden;</p>
 <p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.container {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>background-color: white;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.app-container {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: white;</p>
 <p class="p1"><span class="Apple-converted-space">            </span>padding: 2rem;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 20px;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 10px 25px rgba(0,0,0,0.1);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 30px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 8px 0 #e6d5a1;</p>
 <p class="p1"><span class="Apple-converted-space">            </span>text-align: center;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>max-width: 400px;</p>
 <p class="p1"><span class="Apple-converted-space">            </span>width: 90%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>max-width: 450px;</p>
 <p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p1"><span class="Apple-converted-space">        </span>h1 {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>color: #0284c7;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1.5rem;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.title {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1.2rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: var(--main-color);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.question {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 3.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>gap: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.input-area {</p>
 <p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 1.5rem;</p>
 <p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.question-area {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>font-size: 2.5rem;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>font-weight: bold;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 1.5rem;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>color: #333;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.input-group {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 1.5rem;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
 <p class="p1"><span class="Apple-converted-space">        </span>input {</p>
 <p class="p1"><span class="Apple-converted-space">            </span>font-family: 'Zen Maru Gothic', sans-serif;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>font-size: 2rem;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>width: 150px;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 2.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 180px;</p>
 <p class="p1"><span class="Apple-converted-space">            </span>padding: 10px;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>border: 3px solid #bae6fd;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 4px solid #ffd54f;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-align: center;</p>
 <p class="p1"><span class="Apple-converted-space">            </span>outline: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: border-color 0.3s;</p>
 <p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
 <p class="p1"><span class="Apple-converted-space">        </span>input:focus {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>border-color: #0ea5e9;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-color: var(--main-color);</p>
 <p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
 <p class="p1"><span class="Apple-converted-space">        </span>button {</p>
 <p class="p1"><span class="Apple-converted-space">            </span>font-family: 'Zen Maru Gothic', sans-serif;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1.2rem;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>background-color: #0ea5e9;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 700;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: var(--main-color);</p>
 <p class="p1"><span class="Apple-converted-space">            </span>color: white;</p>
 <p class="p1"><span class="Apple-converted-space">            </span>border: none;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>padding: 10px 30px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 12px 40px;</p>
 <p class="p1"><span class="Apple-converted-space">            </span>border-radius: 50px;</p>
 <p class="p1"><span class="Apple-converted-space">            </span>cursor: pointer;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>transition: transform 0.1s, background-color 0.2s;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 5px 0 #e68a00;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: all 0.1s;</p>
 <p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
 <p class="p1"><span class="Apple-converted-space">        </span>button:active {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>transform: scale(0.95);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transform: translateY(5px);</p>
 <p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p1"><span class="Apple-converted-space">        </span>button:hover {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>background-color: #0284c7;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
 <p class="p1"><span class="Apple-converted-space">        </span>#feedback {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>margin-top: 1.5rem;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1.5rem;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>font-weight: bold;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>height: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>height: 60px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-top: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 700;</p>
 <p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.correct { color: #f43f5e; } /* <span class="s1">正解は赤っぽく（まる）</span> */</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.incorrect { color: #3b82f6; } /* <span class="s1">不正解は青っぽく</span> */</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.correct { color: #f44336; } /* <span class="s1">正解は赤</span> */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.incorrect { color: #2196f3; } /* <span class="s1">不正解は青</span> */</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.score {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-top: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #888;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
 <p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
 <p class="p1">&lt;/head&gt;</p>
 <p class="p1">&lt;body&gt;</p>
 <p class="p2"><br></p>
-<p class="p1">&lt;div class="container"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;h1&gt;2<span class="s1">けたのかけざん</span>&lt;/h1&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="question-area"&gt;</p>
+<p class="p1">&lt;div class="app-container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="title"&gt;2<span class="s1">けたのかけざん</span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">    </span></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="question"&gt;</p>
 <p class="p1"><span class="Apple-converted-space">        </span>&lt;span id="num1"&gt;--&lt;/span&gt; × &lt;span id="num2"&gt;--&lt;/span&gt; =</p>
 <p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
-<p class="p2"><span class="Apple-converted-space">    </span></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="input-group"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;input type="text" id="answerInput" placeholder="<span class="s1">答え</span>" inputmode="numeric"&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="input-area"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;input type="text" id="answer" placeholder="<span class="s1">？</span>" inputmode="numeric" autocomplete="off"&gt;</p>
 <p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
 <p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;button onclick="checkAnswer()" id="mainBtn"&gt;<span class="s1">こたえあわせ</span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button id="btn" onclick="judge()"&gt;<span class="s1">こたえあわせ</span>&lt;/button&gt;</p>
+<p class="p2"><br></p>
 <p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="feedback"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="score"&gt;<span class="s1">これまでに</span> <span class="s1">せいかいした数</span>: &lt;span id="scoreCount"&gt;0&lt;/span&gt;<span class="s1">問</span>&lt;/div&gt;</p>
 <p class="p1">&lt;/div&gt;</p>
 <p class="p2"><br></p>
 <p class="p1">&lt;script&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>let currentAnswer = 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let n1, n2, correctAnswer;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let score = 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const num1Element = document.getElementById('num1');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const num2Element = document.getElementById('num2');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const inputElement = document.getElementById('answer');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const feedbackElement = document.getElementById('feedback');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const btnElement = document.getElementById('btn');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const scoreElement = document.getElementById('scoreCount');</p>
 <p class="p2"><br></p>
-<p class="p3"><span class="s2"><span class="Apple-converted-space">    </span>// </span>全角数字を半角に変換する関数</p>
-<p class="p1"><span class="Apple-converted-space">    </span>function zenToHan(str) {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>return str.replace(/[<span class="s1">０</span>-<span class="s1">９</span>]/g, function(s) {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>// <span class="s1">問題を作る</span></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function makeQuestion() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>// 3<span class="s1">年生：</span>2<span class="s1">桁</span>(10-99) × 1<span class="s1">桁</span>(2-9) <span class="s1">または</span> 2<span class="s1">桁</span>(10-15)<span class="s1">程度の難易度</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>n1 = Math.floor(Math.random() * 90) + 10;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (Math.random() &gt; 0.4) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>n2 = Math.floor(Math.random() * 8) + 2; // 1<span class="s1">桁</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>n2 = Math.floor(Math.random() * 6) + 10; // 10<span class="s1">〜</span>15</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>correctAnswer = n1 * n2;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>num1Element.innerText = n1;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>num2Element.innerText = n2;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>inputElement.value = "";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>feedbackElement.innerText = "";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>btnElement.innerText = "<span class="s1">こたえあわせ</span>";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>btnElement.onclick = judge;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>inputElement.focus();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p3"><span class="s2"><span class="Apple-converted-space">    </span>// </span>全角数字を半角に直す</p>
+<p class="p1"><span class="Apple-converted-space">    </span>inputElement.addEventListener('input', function() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>let val = this.value;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>// <span class="s1">全角を半角に置換</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>val = val.replace(/[<span class="s1">０</span>-<span class="s1">９</span>]/g, function(s) {</p>
 <p class="p1"><span class="Apple-converted-space">            </span>return String.fromCharCode(s.charCodeAt(0) - 0xFEE0);</p>
 <p class="p1"><span class="Apple-converted-space">        </span>});</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p2"><br></p>
-<p class="p3"><span class="s2"><span class="Apple-converted-space">    </span>// </span>問題を作成する関数</p>
-<p class="p1"><span class="Apple-converted-space">    </span>function nextQuestion() {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>// 3<span class="s1">年生向け：片方は</span>2<span class="s1">桁</span>(10-99)<span class="s1">、もう片方は</span>1<span class="s1">桁</span>(2-9) <span class="s1">または</span> 2<span class="s1">桁</span>(10-19)</p>
-<p class="p1"><span class="Apple-converted-space">        </span>const n1 = Math.floor(Math.random() * 90) + 10;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>const n2 = Math.random() &gt; 0.5 ? Math.floor(Math.random() * 8) + 2 : Math.floor(Math.random() * 10) + 10;</p>
-<p class="p2"><span class="Apple-converted-space">        </span></p>
-<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('num1').innerText = n1;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('num2').innerText = n2;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>currentAnswer = n1 * n2;</p>
-<p class="p2"><span class="Apple-converted-space">        </span></p>
-<p class="p1"><span class="Apple-converted-space">        </span>const input = document.getElementById('answerInput');</p>
-<p class="p1"><span class="Apple-converted-space">        </span>input.value = "";</p>
-<p class="p1"><span class="Apple-converted-space">        </span>input.focus();</p>
-<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('feedback').innerText = "";</p>
-<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('mainBtn').innerText = "<span class="s1">こたえあわせ</span>";</p>
-<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('mainBtn').onclick = checkAnswer;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p2"><br></p>
-<p class="p3"><span class="s2"><span class="Apple-converted-space">    </span>// </span>入力時に自動で半角に変換する</p>
-<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById('answerInput').addEventListener('input', function(e) {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>this.value = zenToHan(this.value).replace(/[^0-9]/g, '');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>// <span class="s1">数字以外を削除</span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>this.value = val.replace(/[^0-9]/g, '');</p>
 <p class="p1"><span class="Apple-converted-space">    </span>});</p>
 <p class="p2"><br></p>
-<p class="p3"><span class="s2"><span class="Apple-converted-space">    </span>// </span>エンターキーでも答え合わせできるようにする</p>
-<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById('answerInput').addEventListener('keypress', function(e) {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>// <span class="s1">答え合わせ</span></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function judge() {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const userAnswer = parseInt(inputElement.value);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (isNaN(userAnswer)) return;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>if (userAnswer === correctAnswer) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>feedbackElement.innerText = "<span class="s1">〇</span> <span class="s1">せいかい！</span>";</p>
+<p class="p1"><span class="Apple-converted-space">            </span>feedbackElement.className = "correct";</p>
+<p class="p1"><span class="Apple-converted-space">            </span>score++;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>scoreElement.innerText = score;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>btnElement.innerText = "<span class="s1">つぎへ！</span>";</p>
+<p class="p1"><span class="Apple-converted-space">            </span>btnElement.onclick = makeQuestion;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>feedbackElement.innerText = "× <span class="s1">ざんねん！</span>";</p>
+<p class="p1"><span class="Apple-converted-space">            </span>feedbackElement.className = "incorrect";</p>
+<p class="p1"><span class="Apple-converted-space">            </span>inputElement.value = "";</p>
+<p class="p1"><span class="Apple-converted-space">            </span>inputElement.focus();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p3"><span class="s2"><span class="Apple-converted-space">    </span>// </span>エンターキーで操作</p>
+<p class="p1"><span class="Apple-converted-space">    </span>inputElement.addEventListener('keypress', (e) =&gt; {</p>
 <p class="p1"><span class="Apple-converted-space">        </span>if (e.key === 'Enter') {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>if (document.getElementById('mainBtn').innerText === "<span class="s1">つぎの問題へ</span>") {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>nextQuestion();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (btnElement.innerText === "<span class="s1">つぎへ！</span>") {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>makeQuestion();</p>
 <p class="p1"><span class="Apple-converted-space">            </span>} else {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>checkAnswer();</p>
+<p class="p1"><span class="Apple-converted-space">                </span>judge();</p>
 <p class="p1"><span class="Apple-converted-space">            </span>}</p>
 <p class="p1"><span class="Apple-converted-space">        </span>}</p>
 <p class="p1"><span class="Apple-converted-space">    </span>});</p>
 <p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>// <span class="s1">答え合わせ</span></p>
-<p class="p1"><span class="Apple-converted-space">    </span>function checkAnswer() {</p>
-<p class="p1"><span class="Apple-converted-space">        </span>const userInput = document.getElementById('answerInput').value;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>const feedback = document.getElementById('feedback');</p>
-<p class="p1"><span class="Apple-converted-space">        </span>const btn = document.getElementById('mainBtn');</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>if (userInput === "") return;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>if (parseInt(userInput) === currentAnswer) {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>feedback.innerText = "<span class="s3">○</span> <span class="s1">せいかい！</span>";</p>
-<p class="p1"><span class="Apple-converted-space">            </span>feedback.className = "correct";</p>
-<p class="p1"><span class="Apple-converted-space">            </span>btn.innerText = "<span class="s1">つぎの問題へ</span>";</p>
-<p class="p1"><span class="Apple-converted-space">            </span>btn.onclick = nextQuestion;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>} else {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>feedback.innerText = "× <span class="s1">ざんねん！</span>";</p>
-<p class="p1"><span class="Apple-converted-space">            </span>feedback.className = "incorrect";</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p1"><span class="Apple-converted-space">    </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>// <span class="s1">最初に</span>1<span class="s1">問目を出す</span></p>
-<p class="p1"><span class="Apple-converted-space">    </span>nextQuestion();</p>
+<p class="p3"><span class="s2"><span class="Apple-converted-space">    </span>// </span>最初に一問目を出す</p>
+<p class="p1"><span class="Apple-converted-space">    </span>makeQuestion();</p>
 <p class="p1">&lt;/script&gt;</p>
 <p class="p2"><br></p>
 <p class="p1">&lt;/body&gt;</p>
